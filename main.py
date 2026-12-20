@@ -5,9 +5,9 @@ import os
 from pathlib import Path
 
 ENTRY = (
-    "When the Wi-Fi dies completely, I will hire a carrier pigeon as "
-    "head of IT, tie every message to its leg, and blame every delay "
-    "on scheduled avian maintenance."
+    "When the Wi-Fi dies, I'll promote a pigeon to head of IT, tie my "
+    "messages to its leg, and blame every delay on scheduled avian "
+    "maintenance."
 )
 
 
